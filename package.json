@@ -1,0 +1,26 @@
+{
+  "name": "module9socket",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/kb303/Module9Socket#readme",
+  "bugs": {
+    "url": "https://github.com/kb303/Module9Socket/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kb303/Module9Socket.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "socket.io": "^4.8.3"
+  }
+}
